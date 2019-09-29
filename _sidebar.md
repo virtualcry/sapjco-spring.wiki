@@ -2,8 +2,8 @@
 **<div align=center>Sapjco-Spring wiki!</div>**
 
 ##### **中文**
-* [如何使用](https://github.com/virtualcry/sapjco-spring/wikis/How-to-Use.zh)
-* [快速开始](https://github.com/virtualcry/sapjco-spring/wikis/Quick-Start.zh)
+* [如何使用](https://github.com/virtualcry/sapjco-spring/wiki/How-to-Use.zh)
+* [快速开始](https://github.com/virtualcry/sapjco-spring/wiki/Quick-Start.zh)
 ##### **English**
-* [How to Use](https://github.com/virtualcry/sapjco-spring/wikis/How-to-Use.en)
-* [Quick Start](https://github.com/virtualcry/sapjco-spring/wikis/Quick-Start.en)
+* [How to Use](https://github.com/virtualcry/sapjco-spring/wiki/How-to-Use.en)
+* [Quick Start](https://github.com/virtualcry/sapjco-spring/wiki/Quick-Start.en)
