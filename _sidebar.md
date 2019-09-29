@@ -1,4 +1,3 @@
-**<div align=center>Welcome to the</div>**
 **<div align=center>Sapjco-Spring wiki!</div>**
 
 ##### **中文**
